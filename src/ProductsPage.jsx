@@ -1,13 +1,13 @@
 import Header from "./Header";
-import background from "./assets/background.jpg";
+import background from "./assets/bg2.jpg";
 
 // import your plant images
-import monstera from "./assets/plants/monstera.jpg";
-import lavender from "./assets/plants/lavender.jpg";
-import peacelily from "./assets/plants/peacelily.jpg";
-import cactus from "./assets/plants/cactus.jpg";
-import aloevera from "./assets/plants/aloevera.jpg";
-import rose from "./assets/plants/rose.jpg";
+import monstera from "./assets/plants/montera1.jpg";
+import lavender from "./assets/plants/lavender1.jpg";
+import peacelily from "./assets/plants/peacelily1.jpg";
+import cactus from "./assets/plants/cactus1.jpg";
+import aloevera from "./assets/plants/aloevera1.jpg";
+import rose from "./assets/plants/rose1.jpg";
 
 function ProductsPage({ addToCart, cart }) {
   const categories = {

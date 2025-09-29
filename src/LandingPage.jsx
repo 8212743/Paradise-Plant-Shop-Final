@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import background from "./assets/background.jpg"; // adjust path if needed
+import background from "./assets/bg2.jpg"; // adjust path if needed
 
 function LandingPage() {
   return (
@@ -92,13 +92,10 @@ function LandingPage() {
       }}
    >
       <h2 style={{ marginBottom: "15px" }}>
-        Welcome to Paradise Nursery Plants!
+       🌿 Welcome to Paradise Plant Shop!
       </h2>
         <p>
-           Your little piece of paradise starts here. We believe that every plant
-           brings life, beauty, and joy into a space. From vibrant blooms to lush
-           greenery, our nursery is dedicated to growing healthy plants with love
-           and care — so you can create your own garden sanctuary.
+           Discover the beauty and joy of bringing nature into your space. At Paradise Plant Shop, we believe that every plant tells a story—whether you’re a seasoned plant parent or just starting your green journey. Our carefully curated selection of lush houseplants, vibrant succulents, and unique botanicals is here to brighten your home, purify your air, and inspire a deeper connection with nature. Let’s grow together and create your own little paradise, one plant at a time. 🌱
         </p>
        </div>
       </div>

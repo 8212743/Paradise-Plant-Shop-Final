@@ -1,5 +1,5 @@
 import Header from "./Header";
-import background from "./assets/background.jpg";
+import background from "./assets/bg2.jpg";
 import { Link, useNavigate } from "react-router-dom";
 
 function CartPage({ cart, updateQuantity, removeFromCart, setCart }) {
